@@ -1,0 +1,9 @@
+Tarih,Kullanıcı,Olay Adı,Olay Özellikleri
+2025-07-07,Ali,Kayıt Başlatıldı,platform: Android
+2025-07-07,Ali,Kayıt Tamamlandı,kayıt_yöntemi: Google
+2025-07-07,Ali,Onboarding Tamamlandı,hedef_türü: kilo verme
+2025-07-08,Ali,Yemek Ekle,"yemek_adı: elma, kalori: 80, öğün_türü: ara"
+2025-07-08,Ali,Kilo Kaydet,kilo: 72
+2025-07-09,Ali,Yemek Ekle,"yemek_adı: salata, kalori: 150, öğün_türü: akşam"
+2025-07-10,Ali,Hatırlatıcı Kurdu,hatırlatıcı_saati: 09:00
+2025-07-10,Ali,Premium Satın Aldı,"fiyat: 19.99, plan_süresi: aylık"
